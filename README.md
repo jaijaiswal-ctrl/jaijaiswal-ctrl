@@ -32,7 +32,7 @@ Contributing to [`rapid7/metasploit-framework`](https://github.com/rapid7/metasp
 | [#22268](https://github.com/rapid7/metasploit-framework/pull/22268) | Remove duplicate target prefix in `nntp_login` | Merged |
 
 <details>
-<summary>9 additional merged CVE <code>DisclosureDate</code> metadata PRs (#22300–#22386)</summary>
+<summary><strong>View 9 additional merged CVE <code>DisclosureDate</code> metadata PRs (#22300–#22386)</strong></summary>
 
 | PR | What landed | Status |
 | :--- | :--- | :--- |
@@ -63,7 +63,7 @@ Fixing Angular state bugs, RxJS leaks, `OnPush` change detection issues, and tab
 | [#4583](https://github.com/openMF/web-app/pull/4583) | Preserve active filter when switching offices on Manage Holidays (`WEB-1737`) | Merged |
 
 <details>
-<summary>10 additional merged table sorting, filtering, and formatting PRs (#4505–#4642)</summary>
+<summary><strong>View 10 additional merged table sorting, filtering, and formatting PRs (#4505–#4642)</strong></summary>
 
 | PR | What landed | Status |
 | :--- | :--- | :--- |
