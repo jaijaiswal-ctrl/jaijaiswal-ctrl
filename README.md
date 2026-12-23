@@ -30,7 +30,23 @@ Contributing to [`rapid7/metasploit-framework`](https://github.com/rapid7/metasp
 | [#22430](https://github.com/rapid7/metasploit-framework/pull/22430) | Remove duplicate target prefix in `db2_version` | Merged |
 | [#22277](https://github.com/rapid7/metasploit-framework/pull/22277) | Remove duplicate target prefix in `pop3_version` | Merged |
 | [#22268](https://github.com/rapid7/metasploit-framework/pull/22268) | Remove duplicate target prefix in `nntp_login` | Merged |
-| [#22300](https://github.com/rapid7/metasploit-framework/pull/22300)–[#22386](https://github.com/rapid7/metasploit-framework/pull/22386) | Add verified `DisclosureDate` metadata across HTTP, gather, admin, and post CVE modules (9 PRs) | Merged |
+
+<details>
+<summary>9 additional merged CVE <code>DisclosureDate</code> metadata PRs (#22300–#22386)</summary>
+
+| PR | What landed | Status |
+| :--- | :--- | :--- |
+| [#22386](https://github.com/rapid7/metasploit-framework/pull/22386) | Add verified `DisclosureDate` metadata to Novell MDM, Rails, Tomcat, and WordPress HTTP scanners | Merged |
+| [#22382](https://github.com/rapid7/metasploit-framework/pull/22382) | Add verified `DisclosureDate` metadata to HP IMC, JBoss, and MS09-020 HTTP scanners | Merged |
+| [#22380](https://github.com/rapid7/metasploit-framework/pull/22380) | Add verified `DisclosureDate` metadata to ePMP 1000 and HP IMC HTTP scanners | Merged |
+| [#22379](https://github.com/rapid7/metasploit-framework/pull/22379) | Add verified `DisclosureDate` metadata to WordPress, ZENworks, and Zimbra HTTP scanners | Merged |
+| [#22370](https://github.com/rapid7/metasploit-framework/pull/22370) | Add verified `DisclosureDate` metadata to `scanner/http` CVE modules | Merged |
+| [#22368](https://github.com/rapid7/metasploit-framework/pull/22368) | Add verified `DisclosureDate` metadata to auxiliary and post CVE modules | Merged |
+| [#22365](https://github.com/rapid7/metasploit-framework/pull/22365) | Add verified `DisclosureDate` metadata to `auxiliary/gather` CVE modules | Merged |
+| [#22364](https://github.com/rapid7/metasploit-framework/pull/22364) | Add verified `DisclosureDate` metadata to `auxiliary/admin` CVE modules | Merged |
+| [#22300](https://github.com/rapid7/metasploit-framework/pull/22300) | Add verified `DisclosureDate` metadata to `nginx_source_disclosure` and `admin/http` CVE modules | Merged |
+
+</details>
 
 ---
 
@@ -46,7 +62,23 @@ Fixing Angular state bugs, RxJS leaks, `OnPush` change detection issues, and tab
 | [#4652](https://github.com/openMF/web-app/pull/4652) | Fix sorting, pagination, and refresh behavior on Bulk Import Documents (`WEB-1794`) | Merged |
 | [#4583](https://github.com/openMF/web-app/pull/4583) | Preserve active filter when switching offices on Manage Holidays (`WEB-1737`) | Merged |
 
-*(Plus 10 additional merged table sorting, filtering, and date-formatting fixes across Cashiers, Closing Entries, Tellers, Loan Products, Floating Rate Periods, Tax Components, Holidays, Standing Instructions, Share Dividends, and Scheduler Job History.)*
+<details>
+<summary>10 additional merged table sorting, filtering, and formatting PRs (#4505–#4642)</summary>
+
+| PR | What landed | Status |
+| :--- | :--- | :--- |
+| [#4642](https://github.com/openMF/web-app/pull/4642) | Fix sorting and filtering on Cashiers table (`WEB-1788`) | Merged |
+| [#4639](https://github.com/openMF/web-app/pull/4639) | Fix sorting, filtering, and date formatting on Closing Entries (`WEB-1786`) | Merged |
+| [#4611](https://github.com/openMF/web-app/pull/4611) | Fix sorting and filtering on Tellers table (`WEB-1763`) | Merged |
+| [#4608](https://github.com/openMF/web-app/pull/4608) | Fix sorting on Floating Rate Periods table (`WEB-1761`) | Merged |
+| [#4605](https://github.com/openMF/web-app/pull/4605) | Fix sorting and filtering on Loan Products table (`WEB-1759`) | Merged |
+| [#4586](https://github.com/openMF/web-app/pull/4586) | Fix sorting and filtering on Manage Tax Components table (`WEB-1742`) | Merged |
+| [#4578](https://github.com/openMF/web-app/pull/4578) | Fix sorting and filtering on Manage Holidays table (`WEB-1735`) | Merged |
+| [#4568](https://github.com/openMF/web-app/pull/4568) | Attach sort/paginator and fix nested column sorting on Standing Instructions History (`WEB-1724`) | Merged |
+| [#4566](https://github.com/openMF/web-app/pull/4566) | Fix sorting and filtering on Share Product Dividend table (`WEB-1663`) | Merged |
+| [#4505](https://github.com/openMF/web-app/pull/4505) | Fix End Time header and column sorting on Scheduler Job History (`WEB-1643`) | Merged |
+
+</details>
 
 ---
 
