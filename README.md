@@ -1,4 +1,4 @@
-Hi, I'm **Jai Jaiswal**, a Computer Science undergrad at S-VYASA University (Bengaluru) focused on application security, offensive tooling, and upstream open-source engineering.
+Hi, I'm **Jai Jaiswal**, a Computer Science undergrad at Tensor School of CS & AI (S-VYASA University, Bengaluru) focused on application security, offensive tooling, and upstream open-source engineering.
 
 Most of my time goes into reading large production codebases, finding edge cases in authentication, protocol parsers, and stateful UIs, and shipping clean, tested fixes upstream.
 
