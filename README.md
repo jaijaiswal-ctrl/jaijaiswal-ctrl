@@ -14,6 +14,7 @@ Contributing to [`apache/shiro`](https://github.com/apache/shiro) (`3.1.0`) and 
 
 | Project / PR | What landed | Status |
 | :--- | :--- | :--- |
+| [shiro#3024](https://github.com/apache/shiro/pull/3024) | Only send HSTS header over secure requests in `SslFilter` (RFC 6797) | Merged |
 | [shiro#3020](https://github.com/apache/shiro/pull/3020) | Reject null/blank IP addresses in `IpAddressMatcher` and reset matchers in `IpFilter` | Merged |
 | [fineract#7487](https://github.com/apache/fineract/pull/7487) | Migrate `retrieveHook` to QueryDSL (`FINERACT-3509`) | Merged |
 | [shiro#3016](https://github.com/apache/shiro/pull/3016) | Reject malformed Base64, extra whitespace, and null HTTP methods in HTTP auth filters | Merged |
