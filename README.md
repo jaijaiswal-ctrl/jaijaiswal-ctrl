@@ -10,10 +10,11 @@ Hi, I'm **Jai Jaiswal**, a CS undergrad from Bengaluru. I mostly spend my time d
 
 ### The Apache Software Foundation
 
-Contributing to [`apache/shiro`](https://github.com/apache/shiro) (`3.1.0`) and [`apache/fineract`](https://github.com/apache/fineract) (`develop`) across HTTP auth filters, hash parsing, AOP annotations, and QueryDSL data-access migrations.
+Contributing to [`apache/shiro`](https://github.com/apache/shiro) (`3.1.0`) and [`apache/fineract`](https://github.com/apache/fineract) (`develop`) across HTTP/IP auth filters, cryptographic hash parsing, AOP annotations, and QueryDSL data-access migrations.
 
 | Project / PR | What landed | Status |
 | :--- | :--- | :--- |
+| [shiro#3020](https://github.com/apache/shiro/pull/3020) | Reject null/blank IP addresses in `IpAddressMatcher` and reset matchers in `IpFilter` | Merged |
 | [fineract#7487](https://github.com/apache/fineract/pull/7487) | Migrate `retrieveHook` to QueryDSL (`FINERACT-3509`) | Merged |
 | [shiro#3016](https://github.com/apache/shiro/pull/3016) | Reject malformed Base64, extra whitespace, and null HTTP methods in HTTP auth filters | Merged |
 | [shiro#3010](https://github.com/apache/shiro/pull/3010) | Reject malformed Shiro2, Argon2, and BCrypt hashes with `IllegalArgumentException` | Merged |
@@ -23,10 +24,11 @@ Contributing to [`apache/shiro`](https://github.com/apache/shiro) (`3.1.0`) and 
 
 ### Metasploit Framework · Rapid7
 
-Contributing to [`rapid7/metasploit-framework`](https://github.com/rapid7/metasploit-framework) across scanner modules, output cleanup, and CVE module metadata.
+Contributing to [`rapid7/metasploit-framework`](https://github.com/rapid7/metasploit-framework) across LDAP/auth modules, network scanners, output cleanup, and CVE module metadata.
 
 | PR | What landed | Status |
 | :--- | :--- | :--- |
+| [#22460](https://github.com/rapid7/metasploit-framework/pull/22460) | Derive SSO domain from base DN in `vmware_vcenter_vmdir_auth_bypass` | Merged |
 | [#22430](https://github.com/rapid7/metasploit-framework/pull/22430) | Remove duplicate target prefix in `db2_version` | Merged |
 | [#22277](https://github.com/rapid7/metasploit-framework/pull/22277) | Remove duplicate target prefix in `pop3_version` | Merged |
 | [#22268](https://github.com/rapid7/metasploit-framework/pull/22268) | Remove duplicate target prefix in `nntp_login` | Merged |
@@ -52,27 +54,30 @@ Contributing to [`rapid7/metasploit-framework`](https://github.com/rapid7/metasp
 
 ### Mifos Web App · The Mifos Initiative
 
-Fixing Angular state bugs, RxJS leaks, `OnPush` change detection issues, and table sorting/filtering in [`openMF/web-app`](https://github.com/openMF/web-app).
+Fixing Angular state-management bugs, RxJS subscription leaks, `OnPush` change detection issues, and table sorting/filtering in [`openMF/web-app`](https://github.com/openMF/web-app).
 
 | PR | What landed | Status |
 | :--- | :--- | :--- |
+| [#4728](https://github.com/openMF/web-app/pull/4728) | Fix form control leaks, subscription leaks, and dialog safety in `FixedDepositProductAccountingStepComponent` (`WEB-1874`) | Merged |
+| [#4708](https://github.com/openMF/web-app/pull/4708) | Fix pristine state, `OnPush` updates, and charge edit safety in `SavingsAccountChargesStepComponent` (`WEB-1856`) | Merged |
 | [#4684](https://github.com/openMF/web-app/pull/4684) | Fix accounting rule cleanup, subscription leaks, and dialog safety in `SavingProductAccountingStepComponent` (`WEB-1823`) | Merged |
+| [#4679](https://github.com/openMF/web-app/pull/4679) | Preserve saved account terms and overdraft values in `SavingsAccountTermsStepComponent` (`WEB-1820`) | Merged |
 | [#4673](https://github.com/openMF/web-app/pull/4673) | Fix empty-array validation and tag-based rule crash in `EditRuleComponent` (`WEB-1814`) | Merged |
 | [#4653](https://github.com/openMF/web-app/pull/4653) | Fix dialog crash, `OnPush` updates, and maker-checker handling in Manage Currencies (`WEB-1795`) | Merged |
-| [#4652](https://github.com/openMF/web-app/pull/4652) | Fix sorting, pagination, and refresh behavior on Bulk Import Documents (`WEB-1794`) | Merged |
-| [#4583](https://github.com/openMF/web-app/pull/4583) | Preserve active filter when switching offices on Manage Holidays (`WEB-1737`) | Merged |
 
 <details>
-<summary><strong>View 10 additional merged table sorting, filtering, and formatting PRs (#4505–#4642)</strong></summary>
+<summary><strong>View 12 additional merged table sorting, filtering, and formatting PRs (#4505–#4652)</strong></summary>
 
 | PR | What landed | Status |
 | :--- | :--- | :--- |
+| [#4652](https://github.com/openMF/web-app/pull/4652) | Fix sorting, pagination, and refresh behavior on Bulk Import Documents (`WEB-1794`) | Merged |
 | [#4642](https://github.com/openMF/web-app/pull/4642) | Fix sorting and filtering on Cashiers table (`WEB-1788`) | Merged |
 | [#4639](https://github.com/openMF/web-app/pull/4639) | Fix sorting, filtering, and date formatting on Closing Entries (`WEB-1786`) | Merged |
 | [#4611](https://github.com/openMF/web-app/pull/4611) | Fix sorting and filtering on Tellers table (`WEB-1763`) | Merged |
 | [#4608](https://github.com/openMF/web-app/pull/4608) | Fix sorting on Floating Rate Periods table (`WEB-1761`) | Merged |
 | [#4605](https://github.com/openMF/web-app/pull/4605) | Fix sorting and filtering on Loan Products table (`WEB-1759`) | Merged |
 | [#4586](https://github.com/openMF/web-app/pull/4586) | Fix sorting and filtering on Manage Tax Components table (`WEB-1742`) | Merged |
+| [#4583](https://github.com/openMF/web-app/pull/4583) | Preserve active filter when switching offices on Manage Holidays (`WEB-1737`) | Merged |
 | [#4578](https://github.com/openMF/web-app/pull/4578) | Fix sorting and filtering on Manage Holidays table (`WEB-1735`) | Merged |
 | [#4568](https://github.com/openMF/web-app/pull/4568) | Attach sort/paginator and fix nested column sorting on Standing Instructions History (`WEB-1724`) | Merged |
 | [#4566](https://github.com/openMF/web-app/pull/4566) | Fix sorting and filtering on Share Product Dividend table (`WEB-1663`) | Merged |
