@@ -1,4 +1,4 @@
-Hi, I'm **Jai Jaiswal**, a CS undergrad from Bengaluru. I mostly spend my time digging through open-source codebases, hunting down edge-case bugs in auth, backend, and network code, and sending fixes upstream.
+Hi, I'm **Jai Jaiswal**, a CSE (AI) undergrad from Bengaluru. I mostly spend my time digging through open-source codebases, hunting down edge-case bugs in auth, backend, and network code, and sending fixes upstream.
 
 ### What I like working on
 
